@@ -1,0 +1,14 @@
+[package]
+name = "rust_lib_negative_harmony"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+flutter_rust_bridge = "=2.12.0"
+jazz_chord = { version = "0.1.4", path = "C:/Users/ed/Desktop/rust proj/jazz_chord" }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(frb_expand)'] }
