@@ -61,7 +61,7 @@ class _HomePageState extends State<HomePage> {
                 height: AppBar().preferredSize.height,
               ),
               const SizedBox(width: 8),
-              const Text("Negative Harmony Calculator"),
+              const Text("Negative Harmony Calculator "),
             ],
           ),
         ),

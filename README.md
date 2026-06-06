@@ -1,5 +1,16 @@
 # negative_harmony
 
+flutter_rust_bridge_codegen generate --watch
+flutter run -d windows
+
+If you move the folder, delete the build directory so that CMake will work
+
+
+# If gradle fucks up the cache
+(C:\Users\ed\Desktop\rust proj\negative_harmony2\android\.gradle\8.14> Remove-Item -Path .\fileHashes\ -Recurse -Force)
+
+
+
 A new Flutter project.
 
 ## Getting Started
