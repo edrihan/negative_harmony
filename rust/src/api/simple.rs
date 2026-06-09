@@ -1,4 +1,4 @@
-use jazz_chord::*;
+pub use jazz_chord::*;
 
 #[flutter_rust_bridge::frb(sync)] // Synchronous mode for simplicity of the demo
 pub fn greet(name: String) -> String {
@@ -8,6 +8,15 @@ pub fn greet(name: String) -> String {
 #[flutter_rust_bridge::frb(sync)] // Synchronous mode for simplicity of the demo
 pub fn greet2(name: String) -> String {
     format!("Hello there {name}")
+}
+#[flutter_rust_bridge::frb(non_opaque)]
+// #[flutter_rust_bridge::frb(external)]
+#[flutter_rust_bridge::frb(mirror(jazz_chord::Change))]
+pub struct _Change {
+    pub notes: Vec<Note>,
+}
+impl _Change {
+    pub fn from_notes_string(s: String) -> _Change {}
 }
 
 #[flutter_rust_bridge::frb(sync)] // Synchronous mode for simplicity of the demo

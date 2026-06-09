@@ -32,6 +32,7 @@ class _HomePageState extends State<HomePage> {
   // persisted values
   String chordValue = "Cma";
   String keysValue = "C E G";
+  Change change = Change.new();
 
   @override
   void initState() {
@@ -82,13 +83,17 @@ class _HomePageState extends State<HomePage> {
               ],
             ),
           ),
-          backgroundColor: Colors.pink.shade900,
+          backgroundColor: Colors.black,
           foregroundColor: Colors.white,
           bottom: const TabBar(
+            labelColor: Colors.white,
+            unselectedLabelColor: Colors.yellow,
+            dividerColor: Colors.red,
+
             tabs: [
               Tab(text: 'Chords'),
-              Tab(text: 'Keys'),
-              Tab(text: 'Settings'),
+              Tab(text: 'Index', icon: Icon(Icons.view_list)),
+              Tab(text: 'Settings', icon: Icon(Icons.settings)),
             ],
           ),
         ),

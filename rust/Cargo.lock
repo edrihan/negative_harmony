@@ -601,6 +601,7 @@ dependencies = [
  "cached",
  "concat-string",
  "ezstr",
+ "flutter_rust_bridge",
  "itertools",
  "jazz-accidentals",
  "memoize",
